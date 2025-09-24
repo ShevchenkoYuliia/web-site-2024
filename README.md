@@ -11,6 +11,6 @@ The Figma prototype can be viewed here:
 ## 🛠️ Technologies Used
 
 - HTML5
-- CSS3 / Flexbox / Grid
+- CSS3
 - JavaScript
 - Git & GitHub
