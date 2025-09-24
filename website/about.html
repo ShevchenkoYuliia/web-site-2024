@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ukr">
+<head>
+    <meta charset="Windows 1251">
+    <link rel="stylesheet" href=style.css>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500&family=Noto+Sans+JP:wght@100;200;300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500&family=Noto+Sans+NKo+Unjoined&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/segoe-ui-4" rel="stylesheet">    
+<title>Restaurant Diamond</title>
+<script src="script.js"></script>
+</head>
+ 
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header__inner">
+            <nav class="nav">
+                <a class="nav__link active" href="about.html">про нас</a>
+                <a class="nav__link" href="table.html">меню</a>
+                <a class="nav__link" href="media.html">медіа</a>
+                <a class="nav__link" href="contacts.html">контакти</a>
+                <a class="nav__link" href="canvas.html">canvas</a>
+            </nav>
+                 </div>
+            </nav>
+        </div>
+    </div>
+</header>
+<div class = "container2">
+    <h1 class="textmenu">Про Нас</h1><br>
+    <div class = "row">
+        <div class = "logo">
+            <h2 class="suptitle1">Diamond</h2>
+        </div>
+        <div class ="text_box">
+            <div class = "title">
+                <h1>Ресторан "Diamond" - місце, де смак і елегантність поєднуються в ідеальному гармонійному дуеті.</h1>
+            </div>
+            <div class= "text">
+                <h5>Наша основна мета подарувати вам найкращий гастрономічний досвід та зробити ваш візит незабутнім. 
+                    У нашому ре сторані завжди відбувається щось особливе. Ми регулярно проводимо тематичні вечори, майстер-класи та інші заходи. 
+                    Ми завжди раді гостям і рекомендуємо заздалегідь робити бронювання Ви можете зробити це прямо на нашому вебсайті або зателефонувати нам.</h5>
+            </div>
+        </div>
+    </div>
+    
+    <div class = "wire"></div>
+    <h2 class="hits">  ХІТИ СЕЗОНУ  </h2>
+    <div class = "separator">
+        <div class = "wire"></div>
+         <div class="square"></div>
+           <div class="slider-container">
+            <div class="slider">
+                <div class="slide">
+                    <div class = "head">
+                        <a class="name" href="#">Основні страви</a>
+                    </div>
+                    <div class = "photo_box">
+                        <img class = "photo" src="meat.jpg"/>
+                        <img class = "photo" src="fish.jpg"/>
+                        <img class = "photo" src="soup.jpg"/>
+                    </div>
+                    <div class="name_box">
+                        <a class="name" href="#">М'ясні страви</a>
+                        <a class="name" href="#">Рибні страви</a>
+                        <a class="name" href="#">Перші страви</a>
+                    </div><br>
+                </div>
+                <div class="slide">
+                    <div class = "head">
+                        <a class="name" href="#">Десерти</a>
+                    </div>
+                 <div class = "photo_box">
+                    <img class = "photo" src="pastries.jpg"/>
+                    <img class = "photo" src="ice_cream.jpg"/>
+                    <img class = "photo" src="cake.jpg"/>
+                </div>
+                <div class="name_box">
+                    <a class="name" href="#">Тістечка</a>
+                    <a class="name" href="#">Морозиво</a>
+                    <a class="name" href="#">Торти</a>
+                </div><br>
+                </div>
+                <div class="slide">
+                    <div class = "head">
+                        <a class="name" href="#">Напої</a>
+                    </div>  
+                    <div class = "photo_box">
+                        <img class = "photo" src="coffee.jpg"/>
+                        <img class = "photo" src="fizzy.jpg"/>
+                        <img class = "photo" src="juice.jpg"/>
+                    </div>
+                    <div class="name_box">
+                        <a class="name" href="#">Гарячі напої</a>
+                        <a class="name" href="#">Газовані напої</a>
+                        <a class="name" href="#">Соки</a>
+                    </div><br>
+                </div>
+                <div class="slide">
+                    <div class = "head">
+                        <a class="name" href="#">Сніданки</a>
+                    </div>
+                    <div class = "photo_box">
+                        <img class = "photo" src="pancakes.jpg"/>
+                        <img class = "photo" src="classic.jpg"/>
+                        <img class = "photo" src="croissant.jpg"/>
+                    </div>
+                    <div class="name_box">
+                        <a class="name" href="#">Солодкі сніданки</a>
+                        <a class="name" href="#">Класичні сніданки</a>
+                        <a class="name" href="#">Випічка</a>
+                    </div><br>
+                </div>
+            </div>
+        
+            <div class="prev" onclick="prevSlide()">&#10094;</div>
+            <div class="next" onclick="nextSlide()">&#10095;</div>
+
+            <div class="dots">
+                <div class="dot active" onclick="showSlide(0)"></div>
+                <div class="dot" onclick="showSlide(1)"></div>
+                <div class="dot" onclick="showSlide(2)"></div>
+                <div class="dot" onclick="showSlide(3)"></div>
+            </div>
+           </div>
+    <div class="btn2_box">
+        <a href="table.html" class="btn2">меню</a>
+    </div>
+    <div class="footer">
+        <div class="suptitle_box">
+            <h2 class="suptitle1">Diamond</h2>
+        </div>
+        <div class="box"> 
+            <a class="name" href="about.html">Про нас</a>
+            <a class="name" href="table.html">Меню</a>
+            <a class="name" href="media.html">Медіа</a>
+            <a class="name" href="contacts.html">Контакти</a>
+        </div>
+    </div>
+    <div class = "end">
+        <h3 class = "rules">© DIAMOND 2023.Всі права захищені.</h3>
+    </div>
+</div>
+
+</body>
+</html>
