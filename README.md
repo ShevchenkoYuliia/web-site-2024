@@ -3,6 +3,8 @@
 This is a web project for a restaurant, developed as part of my coursework.  
 A prototype for the website was created in Figma. However, since this is a **learning project**, I had to deviate from the prototype in certain areas according to the requirements.
 
+This project was also my **first attempt at building websites**, so it was a great learning experience in HTML, CSS.
+
 ## 🎨 Prototype
 
 The Figma prototype can be viewed here:  
